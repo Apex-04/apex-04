@@ -10,7 +10,7 @@ Software Developer, Linux User, and passionate maker in my Sophomore year in Com
 [All My Socials](https://apex04.codeberg.page/) 
 
 
-![Top Languages](./languages.svg)
+![Top Languages](https://codeberg.org/apex04/.profile/raw/branch/main/languages.svg)
 last updated 12/08/2026
 
 ## Active Projects
